@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Parlance</title>
         <item>
+            <title>0.5.2</title>
+            <pubDate>Fri, 04 Dec 2026 12:55:58 +0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.5.2</sparkle:fullReleaseNotesLink>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Parlance for Mac 0.5.2
+
+- 新增：解释浮窗可以关掉整段翻译（设置 › 模型 › 翻译，或浮窗里的「不再自动翻译」），只看解释与术语；需要时按 ⌘3 再显示译文。
+- 新增：文字大小增加「小」档，浮窗整体更紧凑。
+- 修复：中文用户选中法文、日文等第三种语言时，译文有时写成英文而不是中文。
+- 修复：中文、日文解释里的逗号改用全角；模型回复格式不完整（术语卡没收尾、标签写错）时，不再整段失败，能正常显示内容。
+- 修复：写作浮窗按 Tab 换到其他版本时，大卡片不再变空；术语卡的「收入术语表」按钮不再盖住释义；解释浮窗在矮屏幕上底部留白、超出时滚动。
+- 修复：英文界面下，关闭翻译后解释浮窗底部的按钮不再换行。
+]]></description>
+            <enclosure url="https://github.com/zjlgdx/parlance-releases/releases/download/v0.5.2/Parlance-0.5.2.dmg" length="4905902" type="application/octet-stream" sparkle:edSignature="jYuRe+qIRSQUbs6nXgNpndUyeta6kJre1RLMVylv5YGhyCGFrrwkSWRUjr7kuiXsLNPi/7DHYsVuhODBo6k3CQ=="/>
+        </item>
+        <item>
             <title>0.5.1</title>
             <pubDate>Mon, 23 Nov 2026 20:11:34 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.5.1</sparkle:fullReleaseNotesLink>
@@ -138,6 +156,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jWSP3jwOnRISWUqAHHVqFF1nuFggYaFbOh4z8ardD98i4yIIWNGAKROvUPNa3sMpUg+pXNw1W8UlS06N9UhzCQ==
-length: 12305
+edSignature: +brz0ahq6YZyfoyT3ciIsR3sF/sfgos+35ZGBibK5FbjLJI+ENMgcPb3eZSSK2pym+dWK3MIVaeVLUiRH1pNDw==
+length: 13983
 -->
