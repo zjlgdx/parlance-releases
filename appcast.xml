@@ -6,6 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Parlance</title>
         <item>
+            <title>0.6.0</title>
+            <pubDate>Mon, 07 Dec 2026 09:36:54 +0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.6.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Parlance for Mac 0.6.0
+
+- 新增：解释浮窗关掉后可以找回上次的解释，不重新请求模型。对同一段文字再按一次解释就原样回来（包括词汇扩展、背景知识和追问）；没选中文字时浮窗里有「上次的解释 ⌘Z」，菜单栏菜单里也有「上次的解释」。只保存在内存里，不写盘。
+- 新增：截屏解释拖框只取框里的文字，英文到词、中文到字，可以单独解释半行、一栏或表格的一格；同一窗口里框外的文字照旧作为上下文。
+- 新增：解释代码、diff 和报错时，原文按行引用；代码注释的译文按代码块显示；没有注释的代码直接给「简单说」。
+- 改进：Ghostty、Warp 等终端里多行选区也能带上窗口上下文。
+- 修复：中文、日文结果里的冒号、引号、括号等标点改用全角。
+- 修复：词汇扩展、背景知识不再显示 HTML 标签；「简单说」里的行内代码不再带反引号。
+- 修复：译文里不再混进来源 App 名或请求说明。
+]]></description>
+            <enclosure url="https://github.com/zjlgdx/parlance-releases/releases/download/v0.6.0/Parlance-0.6.0.dmg" length="5136175" type="application/octet-stream" sparkle:edSignature="B7n7flyDGPJxgnYrSc3i2ftKQO/cwIrPkZXNdhPI/d8bADPwQE9R48kBt5LXKedoeGbN6k6pEKETF/2vf6gNDw=="/>
+        </item>
+        <item>
             <title>0.5.2</title>
             <pubDate>Fri, 04 Dec 2026 12:55:58 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.5.2</sparkle:fullReleaseNotesLink>
@@ -156,6 +175,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +brz0ahq6YZyfoyT3ciIsR3sF/sfgos+35ZGBibK5FbjLJI+ENMgcPb3eZSSK2pym+dWK3MIVaeVLUiRH1pNDw==
-length: 13983
+edSignature: jk8qH6j36ZzMJVgCVUgofHiiUaFXv2+B99d4mSz4Rfu2pQ5KbJcMM1oLo9PKf2yi3leK6HCpBDnhCBF4EsaOCg==
+length: 15866
 -->
