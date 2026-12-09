@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Parlance</title>
         <item>
+            <title>0.7.0</title>
+            <pubDate>Wed, 09 Dec 2026 19:48:33 +0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.7.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Parlance for Mac 0.7.0
+
+- 新增：改写选区快捷键 ⌃⌥⌘R。选中文字后按下，写作浮窗直接带入选区原文；能直接改的输入框里主按钮是「替换选区」，回贴时替换原来的选区；终端里粘贴在光标处。生成期间在原 App 里改了选区，就不替换，结果留在浮窗里。⌘Z 可以回到之前的草稿。
+- 新增：写作语气按来源 App 记住。在终端里切到「给 Agent 的指令」，回到 Slack、Mail 时仍是原来的语气。
+- 改进：License 卡片里的「购买」打开单页结账，邮箱、付款方式和账单信息在同一页。
+- 改进：用 Claude 时，文档模式的追问自动使用提示缓存，连续追问更省钱。
+- 修复：文档模式的追问偶尔带上标签格式时，按可读的 Markdown 显示。
+- 修复：DeepSeek 默认模型改写英文草稿时，更稳定地给出纠错说明。
+]]></description>
+            <enclosure url="https://github.com/zjlgdx/parlance-releases/releases/download/v0.7.0/Parlance-0.7.0.dmg" length="5199869" type="application/octet-stream" sparkle:edSignature="ILpi/APWuqjQYAAVbYYrg1/dIzp35hIPPGV6wpiUJ0vhND32XmstYbt8ARArSlih8Lhqxhz9sG/f4DIYyljQDQ=="/>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Mon, 07 Dec 2026 09:36:54 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.6.0</sparkle:fullReleaseNotesLink>
@@ -175,6 +193,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jk8qH6j36ZzMJVgCVUgofHiiUaFXv2+B99d4mSz4Rfu2pQ5KbJcMM1oLo9PKf2yi3leK6HCpBDnhCBF4EsaOCg==
-length: 15866
+edSignature: Ov+hPuODkVurpvKkW2mnsPexvJuOcsaRqCcySjnUt9FvXnkJjDfgbtP2tV4EAVVauBaNeF5pMYQV8zn6z6G3Ag==
+length: 17603
 -->
