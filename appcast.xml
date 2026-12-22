@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Parlance</title>
         <item>
+            <title>0.8.1</title>
+            <pubDate>Tue, 22 Dec 2026 19:20:41 +0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.8.1</sparkle:fullReleaseNotesLink>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Parlance for Mac 0.8.1
+
+- 改进：设置 › 模型 里，API Key 输入框旁边有了「保存」按钮，按 ↵ 也能保存。填了 Key 还没保存就关闭设置时，会先问要不要保存。
+- 改进：没有存 API Key 时，写作和解释浮窗直接说明缺少 Key，不再和 Key 失效混在一起。
+- 改进：Claude 的备选模型换成 Sonnet 5.6，改写比 Sonnet 5.5 更快，也更少改变原意。已经选了 Sonnet 5.5 的设置照常可用。
+]]></description>
+            <enclosure url="https://github.com/zjlgdx/parlance-releases/releases/download/v0.8.1/Parlance-0.8.1.dmg" length="5397184" type="application/octet-stream" sparkle:edSignature="ADvffUSUf68PjwCwhbVC9Ryc7hvFcNQKr8KE7PzxqPVRJD1c3uvxNER8i8mq5rFR2bb3Yb7EbNE5o8RPzXiJBQ=="/>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Tue, 22 Dec 2026 16:20:37 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.8.0</sparkle:fullReleaseNotesLink>
@@ -208,6 +223,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: XWALhgSGvPxuIlpbTMeMLiE4urZDblWTZ1b+86VlGi0brdfzA5cXnXldrBQyU6KCbCODRiMOnGasgiL661vHBg==
-length: 19098
+edSignature: WJ1oFSO84nL7tfmHkD/wgI2zDaL5T1QwGw0Q1xA7oIwR7koIPfP0jmC2fZOa+YxsLeVQDdM7FXVgTFbAohrpBg==
+length: 20399
 -->
