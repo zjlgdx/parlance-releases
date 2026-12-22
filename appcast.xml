@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Parlance</title>
         <item>
+            <title>0.8.0</title>
+            <pubDate>Tue, 22 Dec 2026 16:20:37 +0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.8.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Parlance for Mac 0.8.0
+
+- 新增：解释浮窗可以附上本机的 agent 会话。点「附上 agent 会话…」或按 ⌘⇧A，从最近的 Claude Code、Codex、pi 会话里选一个，Parlance 会参考其中的提问与回复重新解释，会话里自造的简称也能对上原意。发送前照常脱敏，按 ⌘I 可以查看实际发送的内容。
+- 新增：选「其他（兼容 OpenAI）」时，设置 › 模型 里可以关闭思考，并把首字等待设为 30、60 或 110 秒。用 Ollama 等本机模型时，不再因为模型还在思考就超时。
+- 改进：首字超时的提示写明实际等了几秒，以及可以调整哪个设置。
+]]></description>
+            <enclosure url="https://github.com/zjlgdx/parlance-releases/releases/download/v0.8.0/Parlance-0.8.0.dmg" length="5385430" type="application/octet-stream" sparkle:edSignature="Oyg1Ra6HFD67509LVE8JG05mKVT+KRhSKwjLp3kub1P7PoPNukuhWmUxPWQwx+drEn29WgqVT7dYoPoEgM76Bg=="/>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Wed, 09 Dec 2026 19:48:33 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.7.0</sparkle:fullReleaseNotesLink>
@@ -193,6 +208,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Ov+hPuODkVurpvKkW2mnsPexvJuOcsaRqCcySjnUt9FvXnkJjDfgbtP2tV4EAVVauBaNeF5pMYQV8zn6z6G3Ag==
-length: 17603
+edSignature: XWALhgSGvPxuIlpbTMeMLiE4urZDblWTZ1b+86VlGi0brdfzA5cXnXldrBQyU6KCbCODRiMOnGasgiL661vHBg==
+length: 19098
 -->
