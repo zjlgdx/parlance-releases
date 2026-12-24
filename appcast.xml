@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Parlance</title>
         <item>
+            <title>0.9.0</title>
+            <pubDate>Thu, 24 Dec 2026 12:11:46 +0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.9.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Parlance for Mac 0.9.0
+
+- 新增：授权时，系统设置旁边会出现一张引导卡。macOS 27.2 及更早，把卡片上的 Parlance 图标拖进列表就行；macOS 27.3 起，卡片列出要点的三步。
+- 新增：支持 macOS 27.3 的「选取App」，可以只让 Parlance 控制你选中的 App。在没允许的 App 里，Parlance 会说明原因，并带你去系统设置添加。
+- 改进：在非 Retina 显示器上截屏解释时，手动框选的范围没读到文字，会自动再读一次。
+- 改进：OpenAI 的备选模型换成 GPT-6.2 Sol，Gemini 的备选模型换成 Gemini Helium。已经选了旧型号的设置照常可用。
+]]></description>
+            <enclosure url="https://github.com/zjlgdx/parlance-releases/releases/download/v0.9.0/Parlance-0.9.0.dmg" length="5537841" type="application/octet-stream" sparkle:edSignature="8DZ7/zMxiSDdpnRdkOEuebf2GTqVIDFb0RoucNIty6W2lFOhvY1wM4ffzsX/H/WfIPooU9rxkFpfQU16/N0ICg=="/>
+        </item>
+        <item>
             <title>0.8.1</title>
             <pubDate>Tue, 22 Dec 2026 19:20:41 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/zjlgdx/parlance-releases/releases/tag/v0.8.1</sparkle:fullReleaseNotesLink>
@@ -223,6 +239,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: WJ1oFSO84nL7tfmHkD/wgI2zDaL5T1QwGw0Q1xA7oIwR7koIPfP0jmC2fZOa+YxsLeVQDdM7FXVgTFbAohrpBg==
-length: 20399
+edSignature: h5fo6G60+5xP2KCy7KvMspYMn5GKA6bJRFKmm8LwpqfPpl4mzZNzL23DJvFBBLKy3u6dRjjjQ/VYeju07oL9AQ==
+length: 21886
 -->
